@@ -1,0 +1,131 @@
+.header{
+    
+    height: 100px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6QtgvAiPXAIA_6kbg0rafm08LfNHpr5Iz0uo-0d5LJw&s=10);
+    color: rgba(255, 196, 4, 0.945);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 190px;
+    padding-right: 290px;
+    
+}
+
+.title{
+    justify-content: space-around;
+    padding: 1;
+}
+
+.unordered-list{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.unordered-list a{
+    text-decoration: none;
+    color: aliceblue;
+    font-weight: bold;
+}
+
+h2{
+    text-align: center;
+    padding: 20px;
+    background-color: aquamarine;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; 
+}
+
+
+.starters{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    
+}
+
+.item-1, .item-2, .item-3{
+    border: 2px solid ;
+    width: 220px;
+    height: 220px;
+    padding: 20px ;
+    text-align: center;
+    
+    
+}
+
+
+.main-course{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+
+}
+
+.item-4, .item-5, .item-6, .item-7, .item-8{
+    border: 2px solid ;
+    width: 220px;
+    height: 220px;
+    padding: 20px ;
+    text-align: center;
+
+}
+
+
+.desserts{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+}
+
+.item-9, .item-a, .item-b{
+    border: 2px solid ;
+    width: 220px;
+    height: 220px;
+    padding: 20px;
+    text-align: center;
+
+}
+
+
+.about-us{
+    display: flex;
+    align-items: flex-start;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: rgb(250, 168, 61);
+    padding: 20px;
+    gap: 40px;
+}
+
+.paragraph{
+   
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 24px;
+    
+}
+
+
+footer{
+    height: 130px;
+    display: flex;
+    padding: 20px;
+    
+    justify-content: center;
+    gap: 80px;
+    background-color: #2A1810;
+    text-align: center;
+    color: aliceblue;
+    
+}
+
+h4{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 25px;
+    color: aliceblue;
+}
